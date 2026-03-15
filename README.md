@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi there 	(｡◕‿‿◕｡)
 
+I'm Kasparas Morkunas, a web developer currently based in Spain.
+
+I like to make apps that make my day to day a bit easier and to experiment with web concepts that catch my eye ʕっ•ᴥ•ʔっ
+
+Best ways to reach me would be through my email: kasparas.morkunas@proton.me
 <!--
 **kkasparass/kkasparass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
